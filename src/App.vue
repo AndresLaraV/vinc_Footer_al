@@ -3,8 +3,22 @@
     <router-link to="/">Home</router-link> |
     <router-link to="/about">About</router-link>
   </nav>
-  <router-view/>
+  <router-view />
+  <Footer />
 </template>
+
+<script>
+import HelloWorld from './components/HelloWorld.vue';
+import Footer from './components/footer.vue';
+
+export default {
+  name: "App",
+  components: {
+    HelloWorld,
+    Footer,
+  },
+};
+</script>
 
 <style>
 #app {
